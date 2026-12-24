@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://belajar-logika.disinauni.my.id/sitemap-index.xml

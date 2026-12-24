@@ -1,0 +1,12 @@
+/** Fungsi nilai per `kind` instrumen logika (02 §D.1). Semua murni dan eksak. */
+export { periksaAngka, bacaBilangan, umpanBalikAngka } from './angka.js'
+export { periksaIsiKisi } from './isi-kisi.js'
+export { periksaPilihBiang, sasaranPilihBiang } from './pilih-biang.js'
+export { normalKode, valuasiDariKunci, kunciPasangan, kunciRuang, periksaPilihDunia, sasaranPilihDunia, semuaPasangan, type PasanganKursi, type RuangPilihDunia, type SpekPilihDunia } from './pilih-dunia.js'
+export { periksaPilihPelaku } from './pilih-pelaku.js'
+export { periksaRancang } from './rancang-teka-teki.js'
+export { jawabYa, periksaSusunKalimat, tekaTekiDenganKalimat } from './susun-kalimat.js'
+export { periksaSusunTopi, type Susunan } from './susun-topi.js'
+export { laciKeping, periksaTandaiPasti, type Laci } from './tandai-pasti.js'
+export { jejakUrutan, periksaTebakSisa, ucapanUrut } from './tebak-sisa.js'
+export { periksaTulisFormula } from './tulis-formula.js'
