@@ -11,3 +11,8 @@ Semua perubahan penting pada proyek belajar-logika dicatat di file ini. Format m
 - Branding sendiri: favicon dan og-image rose dengan dua gelembung bicara (satu jujur, satu pembual), ilustrasi beranda dua warga bertopi tanda tanya dan empat kartu dunia.
 - Tes penjaga yang gagal bila masih ada rujukan situs asal (belajar-fisika, belajar-matematika, optika, kombinatorika) di kode, manifest, atau konfigurasi.
 - CI (typecheck, unit test, build, e2e) dan `vercel.json` dengan security headers.
+- Live di [belajar-logika.disinauni.my.id](https://belajar-logika.disinauni.my.id); README menautkan domain (badge Deploy, Deployment, footer).
+- Tes penjaga yang gagal bila `theme_color` di `manifest.json` berbeda dari `theme-color` halaman.
+
+### Fixed
+- `theme_color` di `manifest.json` masih ungu milik belajar-matematika (sisa penyalinan kerangka); kini rose `#BE123C`, sama dengan `theme-color` halaman.

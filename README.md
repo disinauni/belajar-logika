@@ -9,11 +9,11 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
   [![Version](https://img.shields.io/badge/version-v0.1.0--beta.1-orange)](./CHANGELOG.md)
   [![CI](https://github.com/disinauni/belajar-logika/actions/workflows/ci.yml/badge.svg)](https://github.com/disinauni/belajar-logika/actions/workflows/ci.yml)
-  [![Deploy](https://img.shields.io/badge/Deploy-segera-lightgrey?logo=vercel)](#deployment)
+  [![Deploy](https://img.shields.io/badge/Live-belajar--logika.disinauni.my.id-black?logo=vercel)](https://belajar-logika.disinauni.my.id)
   [![Astro](https://img.shields.io/badge/Astro-v7-FF5D01?logo=astro&logoColor=white)](https://astro.build)
   [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
   [![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-  [![Tests](https://img.shields.io/badge/unit%20tests-1468%20passing-brightgreen?logo=vitest)](./src/__tests__)
+  [![Tests](https://img.shields.io/badge/unit%20tests-1469%20passing-brightgreen?logo=vitest)](./src/__tests__)
   [![E2E](https://img.shields.io/badge/e2e-17%20passing-brightgreen?logo=playwright)](./src/__tests__/e2e)
 
 </div>
@@ -168,7 +168,7 @@ import { LessonJP03 } from '@/logika/lessons/u1/LessonJP03'
 
 ## Deployment
 
-Segera live di `belajar-logika.disinauni.my.id` (domain sedang disiapkan). Setelah itu, setiap push ke `main` akan trigger deployment otomatis via Vercel.
+Live di **[belajar-logika.disinauni.my.id](https://belajar-logika.disinauni.my.id)**. Setiap push ke `main` akan trigger deployment otomatis via Vercel.
 
 Project ini fully static (tidak ada server/SSR, semua pemeriksaan latihan berjalan client-side), dan tidak ada environment variable atau secret yang perlu diset. `vercel.json` sudah menyiapkan cache immutable untuk aset build dan security headers (CSP, X-Frame-Options, dll).
 
@@ -181,5 +181,5 @@ Dirilis di bawah [MIT License](./LICENSE). Bebas digunakan, dimodifikasi, dan di
 ---
 
 <div align="center">
-  <sub>Dibuat dengan ❤️ untuk pelajar Indonesia &middot; bagian dari <a href="https://disinauni.my.id">disinauni</a></sub>
+  <sub>Dibuat dengan ❤️ untuk pelajar Indonesia &middot; <a href="https://belajar-logika.disinauni.my.id">belajar-logika.disinauni.my.id</a> &middot; bagian dari <a href="https://disinauni.my.id">disinauni</a></sub>
 </div>
