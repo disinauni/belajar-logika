@@ -14,5 +14,8 @@ Semua perubahan penting pada proyek belajar-logika dicatat di file ini. Format m
 - Live di [belajar-logika.disinauni.my.id](https://belajar-logika.disinauni.my.id); README menautkan domain (badge Deploy, Deployment, footer).
 - Tes penjaga yang gagal bila `theme_color` di `manifest.json` berbeda dari `theme-color` halaman.
 
+### Changed
+- README: [Belajar Algoritma](https://github.com/disinauni/belajar-algoritma) ditambahkan ke daftar situs saudara di paragraf ekosistem disinauni.
+
 ### Fixed
 - `theme_color` di `manifest.json` masih ungu milik belajar-matematika (sisa penyalinan kerangka); kini rose `#BE123C`, sama dengan `theme-color` halaman.

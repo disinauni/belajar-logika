@@ -28,7 +28,7 @@ Rilis pertama berisi **satu rantai vertikal utuh: "Siapa yang berbohong?"**, dar
 
 Seperti Belajar Matematika dan Belajar Fisika, situs ini tidak menjalankan kode. Latihannya berupa **teka-teki interaktif**: memasang topi jujur atau pembual, mencoret kartu dunia yang runtuh, mengisi kisi detektif, menyusun kalimat dari ubin kata. Satu benang mengikat semuanya: tulis semua dunia yang mungkin, lalu biarkan setiap kalimat menjatuhkan dunia yang tidak cocok. Setiap jawaban diperiksa dengan cara yang sama, mencoba semua dunia, dan semuanya berjalan 100% di browser.
 
-Bagian dari [ekosistem disinauni](https://disinauni.my.id) bersama [Belajar C++](https://github.com/disinauni/belajar-cpp), [Belajar Python](https://github.com/disinauni/belajar-python), [Belajar SQL](https://github.com/disinauni/belajar-sql), [Belajar Golang](https://github.com/disinauni/belajar-golang), [Belajar Rust](https://github.com/disinauni/belajar-rust), [Belajar Matematika](https://github.com/disinauni/belajar-matematika), dan [Belajar Fisika](https://github.com/disinauni/belajar-fisika).
+Bagian dari [ekosistem disinauni](https://disinauni.my.id) bersama [Belajar C++](https://github.com/disinauni/belajar-cpp), [Belajar Python](https://github.com/disinauni/belajar-python), [Belajar SQL](https://github.com/disinauni/belajar-sql), [Belajar Golang](https://github.com/disinauni/belajar-golang), [Belajar Rust](https://github.com/disinauni/belajar-rust), [Belajar Matematika](https://github.com/disinauni/belajar-matematika), [Belajar Fisika](https://github.com/disinauni/belajar-fisika), dan [Belajar Algoritma](https://github.com/disinauni/belajar-algoritma).
 
 ---
 
